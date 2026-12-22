@@ -1,20 +1,9 @@
-# RISC-IV-32 Von Neumann CPU with Cache
+# RISC-IV-32 — RTL schematic
 
-ITMO University, Computer Architecture, Lab 3.
+ITMO · Computer Architecture · Lab 3
 
-## Overview
-RTL schematic of a 32-bit RISC-IV processor with a Von Neumann
-architecture (shared memory for instructions and data) and a cache.
+Variant: `risc-iv-32-neumann-cache`
 
-## Files
-- [RISC-IV-32-RTL.pdf](RISC-IV-32-RTL.pdf): schematic for viewing
-- [RISC-IV-32-RTL.drawio](RISC-IV-32-RTL.drawio): editable source
-  (open with [draw.io](https://app.diagrams.net))
+[Open schematic (.drawio)](RISC-IV-32-RTL.drawio)
 
-## Architecture
-- Main blocks: [datapath, control unit, register file, ALU, ...]
-- Cache: [mapping type, size, line size, write policy]
-- Supported instructions: [list]
-
-## Author
-Hamid ([@Hamid-06](https://github.com/Hamid-06))
+The schematic can be opened and edited in [diagrams.net](https://app.diagrams.net/).
